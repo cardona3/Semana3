@@ -1,0 +1,8 @@
+Es importante porque permite saber qué cambios se hicieron y cuándo.
+Ayuda a identificar quién modificó el código en cada momento.
+Facilita corregir errores volviendo a versiones anteriores.
+Evita perder avances importantes del proyecto.
+Permite trabajar en equipo sin sobrescribir el trabajo de otros.
+Organiza el desarrollo en etapas claras y controladas.
+Hace más fácil probar nuevas ideas sin dañar la versión principal.
+En general, mejora el orden, la seguridad y la calidad del software.

@@ -1,0 +1,5 @@
+1Un repositorio en GitHub es un espacio donde se guarda y organiza el código de un proyecto, permitiendo controlar cambios y colaborar con otros.
+
+2 Un commit en Git es guardar cambios del proyecto como una “foto” del código en un momento específico, con un mensaje que describe lo realizado
+
+3 Push en Git es enviar los commits desde tu repositorio local al repositorio remoto, actualizando el proyecto en línea.
